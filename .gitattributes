@@ -1,0 +1,4 @@
+Drivers/** linguist-vendored
+Middlewares/** linguist-vendored
+USB_DEVICE/** linguist-generated
+*.s linguist-vendored
